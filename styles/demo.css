@@ -1,0 +1,13 @@
+/* DEMO - Branch NOU creat LIVE! */
+.demo-section {
+    background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    padding: 2rem;
+    text-align: center;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.demo-section h2 {
+    color: white;
+    margin-bottom: 1rem;
+}
